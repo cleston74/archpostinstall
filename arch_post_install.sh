@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-sudo pacman -S git debugkit fakeroot
+sudo pacman -S git debugedit fakeroot
 sudo pacman -S pipewire pipewire-alsa pipewire-jack pipewire-pulse wireplumber gstreamer gst-libav gst-plugins-base gst-plugins-good gst-plugins-bad gst-plugins-ugly ffmpeg
 git clone https://aur.archlinux.org/yay
 cd yay
